@@ -1,0 +1,66 @@
+{
+  "teacher_acc": 0.9202,
+  "T": 4.0,
+  "alpha": 0.5,
+  "epochs": 10,
+  "plain": {
+    "accs": [
+      0.9133,
+      0.9121,
+      0.9142
+    ],
+    "mean": 0.9132000000000001,
+    "std": 0.0008602325267042583,
+    "profile": {
+      "params": 98834,
+      "nonzero": 98834,
+      "weight_sparsity": 0.0,
+      "dense_kb": 388.9296875,
+      "gzip_kb": 360.12890625,
+      "csr_kb": 772.16015625,
+      "macs": 1994736.0,
+      "effective_macs": 1994736.0,
+      "lat_bs1": {
+        "median_ms": 0.5330999847501516,
+        "p95_ms": 0.805719732306898
+      },
+      "lat_bs128": {
+        "median_ms": 31.201599864289165,
+        "p95_ms": 42.325129639357336
+      },
+      "energy_proxy_dense_uJ": 72.4295456,
+      "energy_proxy_ideal_sparse_uJ": 72.4295456,
+      "energy_cpu_power_mJ": 7.9964997712522745
+    }
+  },
+  "kd": {
+    "accs": [
+      0.9071,
+      0.9041,
+      0.9136
+    ],
+    "mean": 0.9082666666666667,
+    "std": 0.003965125751123419,
+    "profile": {
+      "params": 98834,
+      "nonzero": 98834,
+      "weight_sparsity": 0.0,
+      "dense_kb": 388.9296875,
+      "gzip_kb": 360.28125,
+      "csr_kb": 772.16015625,
+      "macs": 1994736.0,
+      "effective_macs": 1994736.0,
+      "lat_bs1": {
+        "median_ms": 0.33510010689496994,
+        "p95_ms": 0.5082151386886835
+      },
+      "lat_bs128": {
+        "median_ms": 32.12014981545508,
+        "p95_ms": 42.73871483746916
+      },
+      "energy_proxy_dense_uJ": 72.4295456,
+      "energy_proxy_ideal_sparse_uJ": 72.4295456,
+      "energy_cpu_power_mJ": 5.026501603424549
+    }
+  }
+}

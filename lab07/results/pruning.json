@@ -1,0 +1,125 @@
+{
+  "global_0": {
+    "mode": "global",
+    "target": 0,
+    "sparsity": 0.0,
+    "acc_before": 0.9202,
+    "acc_after": 0.9258
+  },
+  "global_0.25": {
+    "mode": "global",
+    "target": 0.25,
+    "sparsity": 0.25,
+    "acc_before": 0.9199,
+    "acc_after": 0.9287
+  },
+  "global_0.5": {
+    "mode": "global",
+    "target": 0.5,
+    "sparsity": 0.5,
+    "acc_before": 0.922,
+    "acc_after": 0.9306
+  },
+  "global_0.75": {
+    "mode": "global",
+    "target": 0.75,
+    "sparsity": 0.75,
+    "acc_before": 0.9172,
+    "acc_after": 0.9268
+  },
+  "global_0.9": {
+    "mode": "global",
+    "target": 0.9,
+    "sparsity": 0.8999998067162246,
+    "acc_before": 0.8412,
+    "acc_after": 0.9298
+  },
+  "global_0.95": {
+    "mode": "global",
+    "target": 0.95,
+    "sparsity": 0.9499994201486739,
+    "acc_before": 0.5978,
+    "acc_after": 0.927
+  },
+  "layer_0": {
+    "mode": "layer",
+    "target": 0,
+    "sparsity": 0.0,
+    "acc_before": 0.9202,
+    "acc_after": 0.9279
+  },
+  "layer_0.25": {
+    "mode": "layer",
+    "target": 0.25,
+    "sparsity": 0.25,
+    "acc_before": 0.9151,
+    "acc_after": 0.9285
+  },
+  "layer_0.5": {
+    "mode": "layer",
+    "target": 0.5,
+    "sparsity": 0.5,
+    "acc_before": 0.7963,
+    "acc_after": 0.9308
+  },
+  "layer_0.75": {
+    "mode": "layer",
+    "target": 0.75,
+    "sparsity": 0.75,
+    "acc_before": 0.4139,
+    "acc_after": 0.9213
+  },
+  "layer_0.9": {
+    "mode": "layer",
+    "target": 0.9,
+    "sparsity": 0.8999988402973478,
+    "acc_before": 0.2206,
+    "acc_after": 0.8888
+  },
+  "layer_0.95": {
+    "mode": "layer",
+    "target": 0.95,
+    "sparsity": 0.949998453729797,
+    "acc_before": 0.0919,
+    "acc_after": 0.851
+  },
+  "structured_0.1": {
+    "mode": "structured",
+    "target": 0.1,
+    "sparsity": 0.1087697028011887,
+    "widths": {
+      "c1": 29,
+      "c2": 58,
+      "c3": 115,
+      "hidden": 150
+    },
+    "acc_before": 0.9154,
+    "acc_after": 0.9275
+  },
+  "structured_0.25": {
+    "mode": "structured",
+    "target": 0.25,
+    "sparsity": 0.26629260809249444,
+    "widths": {
+      "c1": 24,
+      "c2": 48,
+      "c3": 96,
+      "hidden": 150
+    },
+    "acc_before": 0.8878,
+    "acc_after": 0.9237
+  },
+  "structured_0.5": {
+    "mode": "structured",
+    "target": 0.5,
+    "sparsity": 0.5214562007550727,
+    "widths": {
+      "c1": 16,
+      "c2": 32,
+      "c3": 64,
+      "hidden": 150
+    },
+    "acc_before": 0.7509,
+    "acc_after": 0.9229
+  }
+}

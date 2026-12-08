@@ -1,0 +1,24 @@
+{
+  "acc": 0.9202,
+  "train_time_s": 1466.5364661216736,
+  "epochs": 10,
+  "params": 1035132,
+  "nonzero": 1035132,
+  "weight_sparsity": 0.0,
+  "dense_kb": 4046.4296875,
+  "gzip_kb": 3757.841796875,
+  "csr_kb": 8086.98828125,
+  "macs": 8393436.0,
+  "effective_macs": 8393436.0,
+  "lat_bs1": {
+    "median_ms": 2.363450126722455,
+    "p95_ms": 2.825055411085487
+  },
+  "lat_bs128": {
+    "median_ms": 218.16374990157783,
+    "p95_ms": 488.325074920431
+  },
+  "energy_proxy_dense_uJ": 701.0942855999999,
+  "energy_proxy_ideal_sparse_uJ": 701.0942855999999,
+  "energy_cpu_power_mJ": 35.451751900836825
+}
