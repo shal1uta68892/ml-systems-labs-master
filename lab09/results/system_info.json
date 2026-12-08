@@ -1,0 +1,17 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "machine": "AMD64",
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.8",
+  "logical_cpus": 12,
+  "physical_cpus": 8,
+  "ram_gb": 8.3,
+  "torch": "2.3.1+cpu",
+  "torch_threads_default": 8,
+  "seed": 42,
+  "warmup": 10,
+  "reps": 100,
+  "onnxruntime": "1.18.0",
+  "battery_plugged_in": true,
+  "cpu_load_percent_before": 10.9
+}

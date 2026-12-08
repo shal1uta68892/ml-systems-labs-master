@@ -1,0 +1,8 @@
+{
+  "peak_gflops": 560.0,
+  "peak_bw_gbs": 76.8,
+  "ridge_flop_per_byte": 7.291666666666667,
+  "peaks_are_measured_proxy": false,
+  "threads": 8,
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H"
+}

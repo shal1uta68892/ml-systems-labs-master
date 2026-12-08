@@ -1,0 +1,35 @@
+{
+  "training": {
+    "run": "training_1_run",
+    "duration_s": 44.76184549997561,
+    "emissions_kg_co2e": 0.0003573774126115273,
+    "energy_kwh": 0.0005643739894817147,
+    "cpu_energy_kwh": 0.0005284738689661024,
+    "ram_energy_kwh": 3.590012051561246e-05,
+    "gpu_energy_kwh": 0.0,
+    "cpu_power_w": 42.5,
+    "country": "POL",
+    "epochs": 1
+  },
+  "inference": {
+    "run": "inference_run",
+    "duration_s": 26.71913559990935,
+    "emissions_kg_co2e": 0.00021333226173846602,
+    "energy_kwh": 0.00033689644446939493,
+    "cpu_energy_kwh": 0.0003154679641127587,
+    "ram_energy_kwh": 2.1428480356636336e-05,
+    "gpu_energy_kwh": 0.0,
+    "cpu_power_w": 42.5,
+    "country": "POL",
+    "n_inferences": 20000,
+    "energy_per_inference_wh": 1.6844822223469747e-05,
+    "co2_per_inference_g": 1.0666613086923301e-05
+  },
+  "why_estimates": [
+    "CodeCarbon does NOT measure wall-socket power: CPU/RAM energy comes from RAPL (if available) or is estimated from TDP and utilization.",
+    "Power is modelled approximately for the whole machine/process; background OS processes end up in the result.",
+    "Carbon intensity is a country average (not hourly/local), so CO2 = energy x an averaged factor.",
+    "Embodied carbon of hardware, cooling, data-center PUE, network and data storage are not included.",
+    "Short runs (seconds) have low resolution: the sampling interval is 1 s."
+  ]
+}

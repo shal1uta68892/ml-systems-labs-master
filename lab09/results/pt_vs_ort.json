@@ -1,0 +1,40 @@
+{
+  "threads": 1,
+  "runs": 10,
+  "batch": 1,
+  "onnx_model": "C:\\Users\\Daniy\\Desktop\\ml-systems-labs\\lab08\\models\\baseline.onnx",
+  "max_abs_output_diff": 4.291534423828125e-06,
+  "pytorch": {
+    "mean_of_run_p50_ms": 0.748355,
+    "run_to_run_std_ms": 0.010159900754108444,
+    "pooled": {
+      "n": 1000,
+      "p50": 0.7459,
+      "p95": 1.2530299999999999,
+      "p99": 1.4626139999999999,
+      "mean": 0.8134387000000001,
+      "std": 0.17478753999197555,
+      "min": 0.7008,
+      "max": 2.3155
+    }
+  },
+  "onnxruntime": {
+    "mean_of_run_p50_ms": 0.28016500000000005,
+    "run_to_run_std_ms": 0.03172133920740282,
+    "pooled": {
+      "n": 1000,
+      "p50": 0.27,
+      "p95": 0.39579999999999976,
+      "p99": 0.66513,
+      "mean": 0.2946812,
+      "std": 0.07322276312458852,
+      "min": 0.2567,
+      "max": 0.996
+    }
+  },
+  "diff_ms_pt_minus_ort": 0.46818999999999994,
+  "ratio_pt_over_ort": 2.6711223743151353,
+  "noise_sd_of_diff_ms": 0.03330866170299318,
+  "welch_p": 1.3226684365834781e-13,
+  "difference_exceeds_variation": true
+}

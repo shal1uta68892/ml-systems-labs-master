@@ -1,0 +1,14 @@
+[
+  {
+    "name": "baseline_fp32",
+    "acc": 92.02,
+    "size_mb": 4.1438,
+    "latency_ms": 1.3549
+  },
+  {
+    "name": "dynamic_int8_fbgemm",
+    "acc": 91.99,
+    "size_mb": 1.3184,
+    "latency_ms": 1.2073
+  }
+]

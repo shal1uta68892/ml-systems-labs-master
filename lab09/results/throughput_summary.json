@@ -1,0 +1,6 @@
+{
+  "plateau_after_batch": 16,
+  "best_batch": 64,
+  "threads": 8,
+  "gain_threshold": 0.1
+}
